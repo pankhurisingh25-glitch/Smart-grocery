@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Bot</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Grocery Manager</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="grocery.html">Grocery</a></li>
+                <li><a href="consumption.html">Consumption</a></li>
+                <li><a href="nutrition.html">Nutrition Bot</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="nutrition-section">
+            <h2>AI Nutrition Bot</h2>
+            <p>Get nutritional information about your vegetables.</p>
+
+            <form id="nutritionForm">
+                <label for="vegetableName">Select Vegetable</label>
+                <input type="text" id="vegetableName" placeholder="Enter vegetable name">
+
+                <button type="submit">Get Nutrition Info</button>
+            </form>
+        </section>
+
+
+        <section class="nutrition-result">
+            <h2>Nutrition Information</h2>
+            <div id="nutritionResult">
+                <p>Nutrition information will appear here.</p>
+            </div>
+        </section>
+
+    </main>
+
+
+    <script src="js/nutrition.js"></script>
+</body>
+</html>

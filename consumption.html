@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Consumption</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Grocery Manager</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="grocery.html">Grocery</a></li>
+                <li><a href="consumption.html">Consumption</a></li>
+                <li><a href="nutrition.html">Nutrition Bot</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="consumption-form">
+            <h2>Record Daily Consumption</h2>
+            <form id="consumptionForm">
+                <label for="grocerySelect">Select Grocery</label>
+                <select id="grocerySelect">
+                    <option value="">Select Grocery</option>
+                </select>
+
+                <label for="consumedQuantity">Consumed Quantity</label>
+                <input type="number" id="consumedQuantity" min="0" placeholder="Enter quantity">
+
+                <label for="consumedUnit">Unit</label>
+                <select id="consumedUnit">
+                    <option value="">Select Unit</option>
+                    <option value="kg">Kg</option>
+                    <option value="gram">Gram</option>
+                    <option value="liter">Liter</option>
+                    <option value="piece">Piece</option>
+                </select>
+
+                <label for="consumptionDate">Consumption Date</label>
+                <input type="date" id="consumptionDate">
+
+                <button type="submit">Record Consumption</button>
+            </form>
+        </section>
+
+        <section class="consumption-history">
+            <h2>Consumption History</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Grocery Name</th>
+                        <th>Consumed Quantity</th>
+                        <th>Unit</th>
+                        <th>Consumption Date</th>
+                    </tr>
+                </thead>
+
+                <tbody id="consumptionHistory">
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+    
+    <script src="js/consumption.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grocery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Grocery Manager</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="grocery.html">Grocery</a></li>
+                <li><a href="consumption.html">Consumption</a></li>
+                <li><a href="nutrition.html">Nutrition Bot</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="add-grocery">
+            <h2>Add New Grocery</h2>
+
+            <form id="groceryForm">
+                <label for="groceryName">Grocery Name</label>
+                <input type="text" id="groceryName" placeholder="Enter Grocery Name">
+
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" min="0" placeholder="Enter Quantity">
+
+                <label for="unit">Unit</label>
+                <select id="unit">
+                    <option value="">Select Units </option>
+                    <option value="kg">kg</option>
+                    <option value="gram">gram</option>
+                    <option value="piece">piece</option>
+                    <option value="liter">liter</option>
+                </select>
+
+                <label for="purchaseDate">Purchase Date</label>
+                <input type="date" id="purchaseDate">
+
+                <button type="submit">Add Grocery</button>
+            </form>
+
+        </section>
+
+
+        <section class="grocery-list">
+            <h2>Grocery List</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Grocery Name</th>
+                        <th>Quantity</th>
+                        <th>Unit</th>
+                        <th>Purchase Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="groceryList">
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+    
+    <script src="js/grocery.js"></script>
+</body>
+</html>

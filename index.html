@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grocery Manager</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    
+<header>
+    <h1>Smart Grocery Manager</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="grocery.html">Grocery</a></li>
+            <li><a href="consumption.html">Consumption</a></li>
+            <li><a href="nutrition.html">Nutrition Bot</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+    <h2>Welcme to Smart Grocery Manager</h2>
+    <p>Manage your groceries and get nutrition information. </p>
+    <!-- grocery count -->
+    <section class="dashboard">
+
+        <div class="card">
+            <h3>Total Groceries</h3>
+            <p id="totalGroceries">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Low Stock</h3>
+            <p id="lowStock">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Out of Stock</h3>
+            <p id="outOfStock">0</p>
+        </div>
+
+    </section>
+
+    <!-- grocery overview -->
+    <section class="grocery-overview">
+
+        <h2>Grocery Overview</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Grocery Name</th>
+                    <th>Quantity</th>
+                    <th>Unit</th>
+                    <th>Purchase Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="groceryTable">
+            
+            </tbody>
+        </table>
+
+    </section>
+</main>
+
+
+
+
+
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
