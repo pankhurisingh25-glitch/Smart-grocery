@@ -7,7 +7,23 @@ body{
     font-family: Arial, Helvetica, sans-serif;
     background-color: #dad7cd;
     color: #283618;
+    background-image: url("https://t3.ftcdn.net/jpg/03/07/15/28/360_F_307152868_ncMILWfZIhGoAEK8QsFDsScGiRaQMsL0.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+
 }
+
+/* body {
+    background-image: url("https://media.istockphoto.com/id/2172879528/vector/mediterranean-cuisine-seamless-pattern-hand-drawn-food-background.jpg?s=612x612&w=0&k=20&c=bLp85oJJZCz0JmC9Kh0FkL2IznN8qHk8Qky0p6Ab7jQ=");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+} */
+
 header{
     background-color:#283618 ;
     color: white;
@@ -35,10 +51,46 @@ main {
     padding: 10px;
     max-width: 100%;
 }
+#welcomeMsg{
+    text-align: center;
+    color: white;
+}
+#welcomeMsg h2{
+    font-size: 40px;
+
+}
+
+#stockAlert{
+    text-align: center;
+    color: white;
+}
+/* card style */
+.dashboard {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px;
+}
+
+.card {
+    background-color: #dad7cd;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #283618;
+}
+
+.card p {
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
 
 /* Common form styling */
 .add-grocery, .consumption-form, .nutrition-section {
-    background-color: white;
+    background-color: #dad7cd;
     padding: 20px;
     margin: 20px auto;
     max-width: 600px;
@@ -68,19 +120,24 @@ input:focus, select:focus {
 
 /* Buttons */
 button {
-    padding: 10px 15px;
+    padding: 10px 18px;
     background-color: #283618;
     color: white;
-    border: none;
-    border-radius: 4px;
+    border: 1px solid #dad7cd;
+    border-radius: 5px;
     cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #606c38;
 }
 
 /* Table Styling */
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: white;
+    background-color: #dad7cd;
     margin-top: 20px;
 }
 
@@ -97,4 +154,10 @@ th {
 
 td {
     color: #283618;
+}
+.nutrition-result{
+    color: white;
+}
+#nutritionResult{
+    color: white;
 }
